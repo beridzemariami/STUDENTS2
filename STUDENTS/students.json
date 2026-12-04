@@ -1,0 +1,24 @@
+[
+  {
+    "Id": 1,
+    "Faculty": {
+      "Id": 1,
+      "Name": "Computer Science"
+    },
+    "FacultyId": 1,
+    "RollNumber": 7,
+    "Grade": "A",
+    "Name": "mariam beridze"
+  },
+  {
+    "Id": 2,
+    "Faculty": {
+      "Id": 2,
+      "Name": "Engineering"
+    },
+    "FacultyId": 2,
+    "RollNumber": 23,
+    "Grade": "D",
+    "Name": "Van Palmer"
+  }
+]
